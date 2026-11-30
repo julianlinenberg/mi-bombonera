@@ -645,8 +645,8 @@ const CATS = [
   {k:'d', label:'Derrotas', dot:'d', fn:m => m.res === 'P'},
   {k:'super', label:'Superclásico', fn:m => m.rival === 'River'},
   {k:'clasicos', label:'Clásicos', fn:m => CLASICOS.includes(m.rival)},
-  {k:'liber', label:'Libertadores', fn:m => LIBERTADORES.includes(m.torneo)},
-  {k:'suda', label:'Sudamericana', fn:m => SUDAMERICANA.includes(m.torneo)},
+  {k:'liber', label:'Libertadores', fn:m => m.torneo.startsWith('Copa Libertadores')},
+  {k:'suda', label:'Sudamericana', fn:m => m.torneo.startsWith('Copa Sudamericana')},
 ];
 
 // ── helpers ──────────────────────────────────────────
